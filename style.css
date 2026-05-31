@@ -1,0 +1,132 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+body {
+  background: #f4f4f4;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 10px 10px 8px;
+  background: #0000008e;
+  letter-spacing: 1px;
+}
+.logo {
+  font-size: 20px;
+  font-weight: 600;
+  color: #ffffff;
+}
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+nav li a {
+  text-decoration: none;
+  text-transform: uppercase;
+  color: #ffffffb0;
+  font-size: 18px;
+  padding-bottom: 14px;
+  transition: 0.4s;
+}
+
+nav li a:hover,
+nav li a.active {
+  color: #ffee00;
+  cursor: pointer;
+  border-bottom: 2px solid #ffee00;
+}
+
+.search-box {
+  display: flex;
+  gap: 10px;
+  margin-top: 0px;
+}
+.search-box input {
+  padding: 8px;
+  width: 220px;
+  border: none;
+  border-radius: 5px;
+}
+.search-box button {
+  padding: 10px 15px;
+  border: none;
+  background: orange;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.search-box button:hover {
+  background: #3b3b3b;
+}
+
+.todo-container {
+  width: 400px;
+  background: white;
+  margin: 50px auto;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+.todo-container h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+.input-box {
+  display: flex;
+  gap: 10px;
+}
+.input-box input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+.input-box button {
+  padding: 10px 15px;
+  border: none;
+  background: blue;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.input-box button:hover {
+  background: #000000;
+}
+
+/* --- Added styling for task items --- */
+#taskList li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f9f9f9;
+  padding: 10px;
+  margin-top: 10px;
+  border-radius: 5px;
+  border-left: 4px solid blue;
+  cursor: pointer;
+}
+
+#taskList li.completed span {
+  text-decoration: line-through;
+  color: #888;
+}
+
+.delete-btn {
+  background: #ff4d4d;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+.delete-btn:hover {
+  background: #cc0000;
+}
